@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#121212">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌐"
+        android:textSize="64sp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Screen Translator"
+        android:textSize="28sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EN → ภาษาไทย"
+        android:textSize="16sp"
+        android:textColor="#90CAF9"
+        android:layout_marginBottom="48dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="วิธีใช้:\n1. กด 'เริ่มใช้งาน'\n2. อนุญาตสิทธิ์ทั้งหมด\n3. ปุ่ม 'แปล' จะลอยอยู่บนหน้าจอ\n4. เปิดเกม แล้วกดปุ่มแปลได้เลย\n5. แตะหน้าจอเพื่อล้างคำแปล"
+        android:textSize="14sp"
+        android:textColor="#B0BEC5"
+        android:lineSpacingExtra="6dp"
+        android:layout_marginBottom="48dp"/>
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="เริ่มใช้งาน"
+        android:textSize="18sp"
+        android:backgroundTint="#1565C0"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="หยุด"
+        android:textSize="16sp"
+        android:backgroundTint="#B71C1C"/>
+
+</LinearLayout>
